@@ -20,11 +20,11 @@ Configuración y pruebas manuales de Ollama, conservadas como referencia.
 | [`heimdall`](https://github.com/iatheaasitente-a11y/heimdall) | Bot unificado de Telegram (asistente personal) |
 | [`aithea-madre`](https://github.com/iatheaasitente-a11y/aithea-madre) | Flota y plantilla de bots aislados |
 | [`aithea-bitacora`](https://github.com/iatheaasitente-a11y/aithea-bitacora) | Buzones e informes de la oficina |
+| [`aithea-dados`](https://github.com/iatheaasitente-a11y/aithea-dados) | Proyecto paralelo activo: app de dados 3D |
 
 **Repos secundarias o heredadas**
 
 | Repo | Qué es |
 |---|---|
-| [`aithea-dados`](https://github.com/iatheaasitente-a11y/aithea-dados) | App paralela de dados 3D |
 | [`aithea-oficina`](https://github.com/iatheaasitente-a11y/aithea-oficina) | Heredada: el código activo pasó a `aithea/core/` |
 | [`aithea-ollama`](https://github.com/iatheaasitente-a11y/aithea-ollama) | Heredada / de apoyo: la configuración activa está en `aithea/infra/ollama/` |
